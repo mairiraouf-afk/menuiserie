@@ -23,7 +23,8 @@ export default function Hero() {
           L'art du bois sur-mesure
         </h1>
         <p className="text-lg sm:text-xl md:text-2xl mb-10 text-beige-100 max-w-2xl mx-auto">
-          Création de meubles, pose de parquets et aménagements extérieurs. 
+          Création de meubles, pose de parquets et aménagements extérieurs.
+          <br />
           Un savoir-faire artisanal au service de vos projets.
         </p>
         
